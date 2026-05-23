@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday 🎉</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9ecf,#ffd6e8,#ffeaa7);
+    overflow:hidden;
+    font-family:Arial,sans-serif;
+    text-align:center;
+}
+
+.card{
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    animation:pop 1s ease;
+}
+
+h1{
+    color:#ff4081;
+    font-size:50px;
+}
+
+p{
+    color:#444;
+    font-size:20px;
+}
+
+@keyframes pop{
+    from{
+        transform:scale(0.5);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+.balloon{
+    position:absolute;
+    bottom:-150px;
+    width:80px;
+    animation:float 8s linear infinite;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(-120vh);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<img class="balloon" src="https://cdn-icons-png.flaticon.com/512/3468/3468377.png" style="left:10%;">
+<img class="balloon" src="https://cdn-icons-png.flaticon.com/512/3468/3468377.png" style="left:40%; animation-delay:2s;">
+<img class="balloon" src="https://cdn-icons-png.flaticon.com/512/3468/3468377.png" style="left:70%; animation-delay:4s;">
+
+<div class="card">
+    <h1>🎂 Happy Birthday 🎉</h1>
+    <p>Welcome to the Birthday Bash 🥳</p>
+    <p>Have an amazing day 💖</p>
+</div>
+
+</body>
+</html>
